@@ -9,7 +9,8 @@
     body {
       background: linear-gradient(135deg, #ff9a9e, #fad0c4);
       font-family: 'Comic Sans MS', cursive, sans-serif;
-      text-align: center;
+      text-align: center;![Uploading cutie.gif…]()
+
       height: 100vh;
       display: flex;
       justify-content: center;
